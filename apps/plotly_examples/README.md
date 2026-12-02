@@ -96,15 +96,13 @@ chart preview, including legends. "Show more" stays off so tests do not depend
 on remote GitHub datasets. Tests wait for fonts before selecting a schema and
 capturing its preview so chart labels are measured consistently.
 
-The suite uses the local Fluent UI Storybook by default. With Storybook running,
-run from this directory:
+The suite requires `BASE_URL` and has no default Storybook server. With Storybook
+running, run from this directory (replace the example URL with your server):
 
 ```sh
-npx playwright test tests/VegaDeclarativeChartV9SnapshotTests.spec.ts --config playwright.config.ts --workers 1
+BASE_URL=http://127.0.0.1:51548/ npx playwright test tests/VegaDeclarativeChartV9SnapshotTests.spec.ts --config playwright.config.ts --workers 1
 ```
 
-The default URL is
-`http://127.0.0.1:51548/?path=/docs/charts-vegadeclarativechart--docs`.
 Theme and LTR/RTL direction are applied using the charts preview's Fluent addon
 globals and verified against the rendered provider's background color and direction.
 Tests also verify the docs preview's theme label and LTR/RTL switch state,
@@ -116,8 +114,7 @@ The existing shared snapshot helpers and other specs are unchanged. Run the
 Vega navigation regressions without a Storybook server using
 `npx playwright test tests/vegaStorybookSnapshot.spec.ts --config playwright.config.ts`.
 
-Override `BASE_URL` to use another server, for example
-`BASE_URL=http://127.0.0.1:3000/`. For a composed Storybook, supply its full docs URL
+Set `BASE_URL` to the server you want to test. For a composed Storybook, supply its full docs URL
 including the `path` query parameter. Add `--update-snapshots`
 to generate or intentionally update baselines on the target platform. Both the
 standalone Storybook preview iframe and the charts reference iframe are supported.

@@ -32,7 +32,6 @@ const chartTypes = [
 
 const storyId = 'charts-vegadeclarativechart--docs';
 const storySelector = '#story--charts-vegadeclarativechart--default--primary-inner';
-const storybookUrl = 'http://127.0.0.1:51548/?path=/docs/charts-vegadeclarativechart--docs';
 
 for (const theme of ['Web Light', 'Web Dark'] as const) {
   for (const mode of ['LTR', 'RTL'] as const) {
@@ -40,7 +39,11 @@ for (const theme of ['Web Light', 'Web Dark'] as const) {
       test.setTimeout(90000);
 
       test.beforeEach(async ({ page }) => {
-        const url = new URL(process.env.BASE_URL || storybookUrl);
+        const baseUrl = process.env.BASE_URL;
+        if (!baseUrl) {
+          throw new Error('Set BASE_URL to the Storybook URL before running Vega snapshot tests.');
+        }
+        const url = new URL(baseUrl);
         url.searchParams.set('path', url.searchParams.get('path') || `/docs/${storyId}`);
         await page.goto(url.href, { waitUntil: 'domcontentloaded', timeout: 60000 });
         await openVegaStorybookPreview(page, storyId, theme, mode);
