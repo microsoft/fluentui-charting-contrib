@@ -87,6 +87,41 @@ overlays appearing after setup or interactions), lazy iframe rendering, empty
 stories, HTML-only legends, and chart animations that initially render a blank
 frame.
 
+### Vega declarative chart snapshots
+
+The Vega suite covers all 25 built-in schemas from the VegaDeclarativeChart docs
+in Web Light/Web Dark themes and LTR/RTL layouts (100 snapshots). It selects each
+schema by name, verifies the built-in dropdown options, and captures only the
+chart preview, including legends. "Show more" stays off so tests do not depend
+on remote GitHub datasets. Tests wait for fonts before selecting a schema and
+capturing its preview so chart labels are measured consistently.
+
+The suite uses the local Fluent UI Storybook by default. With Storybook running,
+run from this directory:
+
+```sh
+npx playwright test tests/VegaDeclarativeChartV9SnapshotTests.spec.ts --config playwright.config.ts --workers 1
+```
+
+The default URL is
+`http://127.0.0.1:51548/?path=/docs/charts-vegadeclarativechart--docs`.
+Theme and LTR/RTL direction are applied using the charts preview's Fluent addon
+globals and verified against the rendered provider's background color and direction.
+Tests also verify the docs preview's theme label and LTR/RTL switch state,
+regardless of the server's origin. The hidden manager preview is ignored when
+a charts reference iframe is active.
+
+Vega-specific iframe navigation is isolated in `tests/vegaStorybookSnapshot.ts`.
+The existing shared snapshot helpers and other specs are unchanged. Run the
+Vega navigation regressions without a Storybook server using
+`npx playwright test tests/vegaStorybookSnapshot.spec.ts --config playwright.config.ts`.
+
+Override `BASE_URL` to use another server, for example
+`BASE_URL=http://127.0.0.1:3000/`. For a composed Storybook, supply its full docs URL
+including the `path` query parameter. Add `--update-snapshots`
+to generate or intentionally update baselines on the target platform. Both the
+standalone Storybook preview iframe and the charts reference iframe are supported.
+
 ## Developing with local version of react-charting package
 1. Navigate to the local setup of `fluentui\packages\charts\react-charting`
 2. Run `yarn link`
