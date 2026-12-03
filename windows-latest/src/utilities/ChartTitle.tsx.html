@@ -30,9 +30,9 @@
         
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">71.42% </span>
+                <span class="strong">91.07% </span>
                 <span class="quiet">Branches</span>
-                <span class='fraction'>40/56</span>
+                <span class='fraction'>51/56</span>
             </div>
         
             
@@ -240,30 +240,17 @@
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-yes">44x</span>
-<span class="cline-any cline-yes">1134x</span>
+<span class="cline-any cline-yes">1305x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">126x</span>
-<span class="cline-any cline-yes">126x</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">126x</span>
+<span class="cline-any cline-yes">145x</span>
+<span class="cline-any cline-yes">145x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">126x</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">126x</span>
+<span class="cline-any cline-yes">145x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
@@ -271,14 +258,27 @@
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">126x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">145x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">145x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">126x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">145x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">145x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
@@ -359,7 +359,7 @@ export interface IChartTitleProps {
 export const ChartTitle: React.FunctionComponent&lt;IChartTitleProps&gt; = props =&gt; {
   const { title, x, y, maxWidth, className, titleStyles, tooltipProps, tooltipClassName, theme } = props;
 &nbsp;
-  const { titleFont, titleXAnchor, titleYAnchor, titlePad } = <span class="branch-0 cbranch-no" title="branch not covered" >titleStyles </span>?? {};
+  const { titleFont, titleXAnchor, titleYAnchor, titlePad } = titleStyles ?? {};
   const computedTextAnchor = titleXAnchor === 'left' ? <span class="branch-0 cbranch-no" title="branch not covered" >'start' </span>: titleXAnchor === 'right' ? <span class="branch-0 cbranch-no" title="branch not covered" >'end' </span>: 'middle';
 &nbsp;
   // Calculate dominantBaseline from titleYAnchor for vertical alignment
@@ -376,17 +376,17 @@ export const ChartTitle: React.FunctionComponent&lt;IChartTitleProps&gt; = props
       : 'auto';
 &nbsp;
   // Calculate x position with padding adjustments
-  const computedX = x + (<span class="branch-1 cbranch-no" title="branch not covered" >titlePad?.l<span class="branch-0 cbranch-no" title="branch not covered" > </span>?? 0</span>) - (<span class="branch-1 cbranch-no" title="branch not covered" >titlePad?.r<span class="branch-0 cbranch-no" title="branch not covered" > </span>?? 0</span>);
+  const computedX = x + (titlePad?.l ?? 0) - (titlePad?.r ?? 0);
 &nbsp;
   // Calculate y position with padding adjustments
   const calculatedY =
     (y ??
       Math.max(
-        (typeof <span class="branch-1 cbranch-no" title="branch not covered" >titleFont?.size </span>=== 'number' ? <span class="branch-0 cbranch-no" title="branch not covered" >titleFont.size </span>: 13) + AXIS_TITLE_PADDING,
+        (typeof titleFont?.size === 'number' ? titleFont.size : 13) + AXIS_TITLE_PADDING,
         CHART_TITLE_PADDING - AXIS_TITLE_PADDING,
       )) +
-    (<span class="branch-1 cbranch-no" title="branch not covered" >titlePad?.t<span class="branch-0 cbranch-no" title="branch not covered" > </span>?? 0</span>) -
-    (<span class="branch-1 cbranch-no" title="branch not covered" >titlePad?.b<span class="branch-0 cbranch-no" title="branch not covered" > </span>?? 0</span>);
+    (titlePad?.t ?? 0) -
+    (titlePad?.b ?? 0);
 &nbsp;
   const commonSvgToolTipProps: Partial&lt;ISVGTooltipTextProps&gt; = {
     wrapContent,
@@ -421,7 +421,7 @@ ChartTitle.displayName = 'ChartTitle';
             <div class='footer quiet pad2 space-top1 center small'>
                 Code coverage generated by
                 <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
-                at 2026-12-03T08:07:48.483Z
+                at 2026-12-03T16:08:45.653Z
             </div>
         <script src="../../prettify.js"></script>
         <script>
