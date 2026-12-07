@@ -39,7 +39,7 @@ for (const theme of ['Web Light', 'Web Dark'] as const) {
       test.setTimeout(90000);
 
       test.beforeEach(async ({ page }) => {
-        await page.goto(`http://localhost:3000/?path=/docs/${storyId}`, {
+        await page.goto(`http://localhost:3000/?path=/docs/charts_${storyId}`, {
           waitUntil: 'domcontentloaded',
           timeout: 60000,
         });
