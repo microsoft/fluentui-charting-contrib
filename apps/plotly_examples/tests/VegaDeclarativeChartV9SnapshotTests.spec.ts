@@ -39,13 +39,10 @@ for (const theme of ['Web Light', 'Web Dark'] as const) {
       test.setTimeout(90000);
 
       test.beforeEach(async ({ page }) => {
-        const baseUrl = process.env.BASE_URL;
-        if (!baseUrl) {
-          throw new Error('Set BASE_URL to the Storybook URL before running Vega snapshot tests.');
-        }
-        const url = new URL(baseUrl);
-        url.searchParams.set('path', url.searchParams.get('path') || `/docs/${storyId}`);
-        await page.goto(url.href, { waitUntil: 'domcontentloaded', timeout: 60000 });
+        await page.goto(`http://localhost:3000/?path=/docs/${storyId}`, {
+          waitUntil: 'domcontentloaded',
+          timeout: 60000,
+        });
         await openVegaStorybookPreview(page, storyId, theme, mode);
 
         const example = page.locator(storySelector);
