@@ -77,7 +77,7 @@ jobs:
               run: |
                 cd contrib_repo/apps/plotly_examples
                 npx playwright install
-                npx playwright test tests/FluentUIv9ChartsSnapshotTests.spec.ts --config playwright-storybook-v9.config.ts --update-snapshots || true
+                npx playwright test tests/FluentUIv9ChartsSnapshotTests.spec.ts tests/VegaDeclarativeChartV9SnapshotTests.spec.ts --config playwright-storybook-v9.config.ts --update-snapshots || true
 
             - name: Create branch with timestamp
               if: github.event_name == 'workflow_dispatch' || steps.skip_check.outputs.skip_job != 'true'

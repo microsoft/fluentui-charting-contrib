@@ -89,7 +89,7 @@ jobs:
               run: |
                 cd contrib_repo/apps/plotly_examples
                 npx playwright install
-                npx playwright test tests/FluentUIv9ChartsSnapshotTests.spec.ts --config playwright-storybook-v9.config.ts || true
+                npx playwright test tests/FluentUIv9ChartsSnapshotTests.spec.ts tests/VegaDeclarativeChartV9SnapshotTests.spec.ts --config playwright-storybook-v9.config.ts || true
               continue-on-error: true
               env:
                 GITHUB_WORKFLOW: "[Charts V9] Storybook Test coverage"

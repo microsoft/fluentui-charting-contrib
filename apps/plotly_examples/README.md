@@ -96,11 +96,12 @@ chart preview, including legends. "Show more" stays off so tests do not depend
 on remote GitHub datasets. Tests wait for fonts before selecting a schema and
 capturing its preview so chart labels are measured consistently.
 
-The suite requires `BASE_URL` and has no default Storybook server. With Storybook
-running, run from this directory (replace the example URL with your server):
+The suite navigates to
+`http://localhost:3000/?path=/docs/charts-vegadeclarativechart--docs`.
+With Storybook running on port 3000, run from this directory:
 
 ```sh
-BASE_URL=http://127.0.0.1:51548/ npx playwright test tests/VegaDeclarativeChartV9SnapshotTests.spec.ts --config playwright.config.ts --workers 1
+npx playwright test tests/VegaDeclarativeChartV9SnapshotTests.spec.ts --config playwright.config.ts --workers 1
 ```
 
 Theme and LTR/RTL direction are applied using the charts preview's Fluent addon
@@ -114,10 +115,17 @@ The existing shared snapshot helpers and other specs are unchanged. Run the
 Vega navigation regressions without a Storybook server using
 `npx playwright test tests/vegaStorybookSnapshot.spec.ts --config playwright.config.ts`.
 
-Set `BASE_URL` to the server you want to test. For a composed Storybook, supply its full docs URL
-including the `path` query parameter. Add `--update-snapshots`
+No `BASE_URL` environment variable is needed. Add `--update-snapshots`
 to generate or intentionally update baselines on the target platform. Both the
 standalone Storybook preview iframe and the charts reference iframe are supported.
+
+The V9 Storybook coverage workflow (`testCoverage_v9storybook.yml`) runs the Vega
+suite alongside the existing V9 chart snapshots, using the pipeline's local
+Storybook server without an explicit `BASE_URL` environment variable. The snapshot-update workflow
+(`update_v9_storybook_snapshots.yml`) includes the same suite with
+`--update-snapshots` to generate Windows baselines. Run the snapshot-update
+workflow and merge its generated baselines before expecting the new Vega
+comparisons to pass on Windows; the checked-in macOS baselines are platform-specific.
 
 ## Developing with local version of react-charting package
 1. Navigate to the local setup of `fluentui\packages\charts\react-charting`
