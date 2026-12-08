@@ -97,8 +97,10 @@ on remote GitHub datasets. Tests wait for fonts before selecting a schema and
 capturing its preview so chart labels are measured consistently.
 
 The suite navigates to
-`http://localhost:3000/?path=/docs/charts-vegadeclarativechart--docs`.
-With Storybook running on port 3000, run from this directory:
+`http://localhost:3000/?path=/docs/charts_charts-vegadeclarativechart--docs`.
+The `charts_` prefix selects the charts reference in the composed public-docsite
+Storybook used by CI. The preview story ID remains unprefixed. With that
+Storybook running on port 3000, run from this directory:
 
 ```sh
 npx playwright test tests/VegaDeclarativeChartV9SnapshotTests.spec.ts --config playwright.config.ts --workers 1
