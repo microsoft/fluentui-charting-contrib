@@ -1334,10 +1334,10 @@
   dependencies:
     tslib "^2.1.0"
 
-"@fluentui/keyboard-keys@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/keyboard-keys/-/keyboard-keys-0.0.0-nightly-20261116-0408.1.tgz#e9de28616d6f47ad6f2e298288e36dcd794b5e54"
-  integrity sha512-pIW9E6DyFVKdNGuoHOiyrbQh3hQLsfOR/4B6tHFElfpOFhSz7hEwIbPXIHoOdky4UlDEkVkUQDHecJwWDC6xfg==
+"@fluentui/keyboard-keys@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/keyboard-keys/-/keyboard-keys-0.0.0-nightly-20261221-0408.1.tgz#d5306381a6927ad5e344df9d541041a981b331fc"
+  integrity sha512-hUJFUHK9RIYk5YmtVRqHns4sF+KMvruaoJ/UIP0ufUpzH4U9WDICT+QO2EEdOXTMwgoiY1Fh62dI/nmJ2Ssiew==
   dependencies:
     "@swc/helpers" "^0.5.1"
 
@@ -1356,10 +1356,10 @@
     "@fluentui/set-version" "^8.2.24"
     tslib "^2.1.0"
 
-"@fluentui/priority-overflow@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/priority-overflow/-/priority-overflow-0.0.0-nightly-20261116-0408.1.tgz#b41e6dc1d665529cd9dffbc9de88fb2f777734a6"
-  integrity sha512-LxyYXEBRMPXnaTCQRpQ9fG2i0B9Ghmm5/hA02rOnDOoJ6SikCyCPB5+MTOjzucllsDt0HBeuBzEzVk6C4uPB8w==
+"@fluentui/priority-overflow@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/priority-overflow/-/priority-overflow-0.0.0-nightly-20261221-0408.1.tgz#4ea29a075fbaf34d5049f5fd991983ac92720ba0"
+  integrity sha512-HVL9ZHxBsvkMcNrQq8joUVkU6+7F9qaX1n1ttyKhulDK5emO3D9xu1YNhXQNkS7mfTBNqK0UFmrG4qnqiU90pA==
   dependencies:
     "@swc/helpers" "^0.5.1"
 
@@ -1403,16 +1403,16 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-aria@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-aria/-/react-aria-0.0.0-nightly-20261116-0408.1.tgz#42787a459815859a68cb4c9d1a7f83909caf4af6"
-  integrity sha512-w0ctOVy3nOUN1mQ2H1k431vM+nlu/5ensDMOsSy+LqDUzJCLh6O/CDjkdNd/6NX4o3SSUrgIcTvnu7XpB2saXA==
+"@fluentui/react-aria@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-aria/-/react-aria-0.0.0-nightly-20261221-0408.1.tgz#41b338199c7162976cfdc53ee6d70879847adfde"
+  integrity sha512-aPt4paAOqaq9DX4+Key37edZec6IvWwxbOMwsFxGuWZOlgtu2o5n1AK33Dcp/K0RykqxVXOfk/re5zjlCskkEw==
   dependencies:
-    "@fluentui/keyboard-keys" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-jsx-runtime" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-tabster" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/keyboard-keys" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-jsx-runtime" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-tabster" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@swc/helpers" "^0.5.1"
 
 "@fluentui/react-aria@^9.17.3":
@@ -1475,19 +1475,18 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-button@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-button/-/react-button-0.0.0-nightly-20261116-0408.1.tgz#5a545cf72415dffdb6daa226e28390751aa05c3a"
-  integrity sha512-0Z+yFfpFgqQB09YEsBkIiBy9H87FI3zWcnYujjTijNInKfed/0U5/fhww57P3n13LGJSxekW5ZOsZwbv8JFlzw==
+"@fluentui/react-button@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-button/-/react-button-0.0.0-nightly-20261221-0408.1.tgz#498bfbc30a37a55a5d888cf67abcfdfe0483d166"
+  integrity sha512-4x44Ya5D3DyUboSdghGavA1fHS3x6kHTFUTiC1lEpRL41IxSuRGyAsIhfOaRbgLWFmtLTDMoNgDJ4J2Y6W8/1A==
   dependencies:
-    "@fluentui/keyboard-keys" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-aria" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/react-aria" "0.0.0-nightly-20261221-0408.1"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-tabster" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-theme" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/react-jsx-runtime" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-tabster" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-theme" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
@@ -1577,21 +1576,21 @@
     d3-time-format "^3.0.0"
     tslib "^2.1.0"
 
-"@fluentui/react-charts@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-charts/-/react-charts-0.0.0-nightly-20261116-0408.1.tgz#1d36f7c657e2fe739ef06d0f61593e8369129ed2"
-  integrity sha512-FVf1W5Z8nKVpZNFIHiv+xWUcABGSxG3y4CviKY7LennHs4bn2TTDd9WS7Ovzd9E+Rs6tnYtyt/OtU6aTGpU5zQ==
+"@fluentui/react-charts@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-charts/-/react-charts-0.0.0-nightly-20261221-0408.1.tgz#2d8607cb02be7f7a50895173e86cef57eb8358b6"
+  integrity sha512-tzEh4D5S6C/crJ3VgDCbQ4iLkONc1KplOZBc8/Iac+qb77JfdBeZMsEOqmwa2tB/YyafC+e1Bguk8K5HkfeAew==
   dependencies:
     "@fluentui/chart-utilities" "^1.1.41"
-    "@fluentui/react-button" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-jsx-runtime" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-overflow" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-popover" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-tabster" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-theme" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-tooltip" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/react-button" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-jsx-runtime" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-overflow" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-popover" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-tabster" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-theme" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-tooltip" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
     "@types/d3-array" "^3.0.0"
@@ -1736,12 +1735,12 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-context-selector@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-context-selector/-/react-context-selector-0.0.0-nightly-20261116-0408.1.tgz#e06adfd3fa3c14a5051103917cfe5222fb47a127"
-  integrity sha512-Qp9kHclozOTM9Oul6+r4/hPVHhlBSxDajyuRUDldWTpZpNUmfhzOkDaQERSoi2+nmqCTI2uOSd+GarwYVW+Z9w==
+"@fluentui/react-context-selector@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-context-selector/-/react-context-selector-0.0.0-nightly-20261221-0408.1.tgz#b2ef55b13c57c0d637a98dbeace3936693c8adaf"
+  integrity sha512-AvVGjmmyi5PEEc3x302twlFjtYfzvJpSk6m0P3Rg34CpFqldY6d3lTlnvxXWOL7c9vW32GiDDDI+QSIftVDT0A==
   dependencies:
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@swc/helpers" "^0.5.1"
 
 "@fluentui/react-context-selector@^9.2.9":
@@ -1901,12 +1900,12 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-jsx-runtime@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-jsx-runtime/-/react-jsx-runtime-0.0.0-nightly-20261116-0408.1.tgz#c80be40e96e88dba427a070092078282f30aaf04"
-  integrity sha512-87tsbHSjno6ujGqRY55yzaZ1+M7q75enFpEzLri78knTXiBXmxLCZOnmTx4ZZ/DYFNSnrIL46LlQVUkw6iaREw==
+"@fluentui/react-jsx-runtime@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-jsx-runtime/-/react-jsx-runtime-0.0.0-nightly-20261221-0408.1.tgz#6c5f837dd0dea3a758e87135f2ef01dcd07acac2"
+  integrity sha512-8X3EPRkBqMrijvVJIO9/903rUcWotbxEiC2Bjz2yur1NjRUm4uyfe3FL50ZsLv6HT0TNSFoUN8u+Dw7vPWiJzw==
   dependencies:
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@swc/helpers" "^0.5.1"
 
 "@fluentui/react-jsx-runtime@^9.3.0":
@@ -1996,13 +1995,13 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-motion-components-preview@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-motion-components-preview/-/react-motion-components-preview-0.0.0-nightly-20261116-0408.1.tgz#097b0e53c365a8a13f4a17845fa13bffb728e70e"
-  integrity sha512-lXWyFpGeatwciPbdpQbusLkBFQzT/zcQqE8canwdCjDFlux2lSoAi4dgs/OlfGwGdnahatUKhpCa0IGLsb5UTg==
+"@fluentui/react-motion-components-preview@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-motion-components-preview/-/react-motion-components-preview-0.0.0-nightly-20261221-0408.1.tgz#1a5fa6607024a6f49a3ca2df2ee63188d6dfa6eb"
+  integrity sha512-iODVI9r06EvoFXL5QPvMjhGesHuiKzbXQrpUuttGZNEFy8A0Z+d9eIiwMmUbLB4E5LcQIy8FPntNEqtXtyoHFQ==
   dependencies:
-    "@fluentui/react-motion" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/react-motion" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@swc/helpers" "^0.5.1"
 
 "@fluentui/react-motion-components-preview@^0.11.1":
@@ -2022,13 +2021,13 @@
     "@fluentui/react-utilities" "^9.25.1"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-motion@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-motion/-/react-motion-0.0.0-nightly-20261116-0408.1.tgz#5594d49a3ad22ab4ef4d96b44af9fa5986799621"
-  integrity sha512-zmDsM6fJWN0xK+1yaTr1P4YMhDRY+ooOYpoO4N9z4fnI/gghtwI1ARyxsA6KxEZ1gIArHCF0F6kbsaRwUAiy0g==
+"@fluentui/react-motion@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-motion/-/react-motion-0.0.0-nightly-20261221-0408.1.tgz#11aac29401f8185874fbbfa0d9810741eb2b71ae"
+  integrity sha512-W+gLroc2JY18qLJ5jiX285bJU1RtoDQkJ2CkZXqjlv11iyloGB9NUSEKj2g6fFoH0AJBfnQ9ZuwBrtBq695+yQ==
   dependencies:
-    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@swc/helpers" "^0.5.1"
 
 "@fluentui/react-nav@^9.3.10":
@@ -2052,15 +2051,14 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-overflow@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-overflow/-/react-overflow-0.0.0-nightly-20261116-0408.1.tgz#6e0582c993d6acdc3495d0bfd3ae0fd9ea12152c"
-  integrity sha512-wB1yaXCkPHseOrG+9VQZRJhwjAMYR46dRxBLbwkZw/CAh3VugV9TQeGgtBzjaCBhBZzLCbxPAKhQQ9Y0zUKxPQ==
+"@fluentui/react-overflow@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-overflow/-/react-overflow-0.0.0-nightly-20261221-0408.1.tgz#40fe95f4b309884b396d8831074de9ff4fd40770"
+  integrity sha512-DOO/iIfFAeg7A50khj1xYIn3v2apEgOm9Zmz0W2Q61/dfImdcLZ8edZgzw56AcjxmJU6K5j8yI51S5gJEWiR5w==
   dependencies:
-    "@fluentui/priority-overflow" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-theme" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/priority-overflow" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
@@ -2090,23 +2088,23 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-popover@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-popover/-/react-popover-0.0.0-nightly-20261116-0408.1.tgz#991303fc2c24077c383854c21d02f1c7871afd04"
-  integrity sha512-1BOcHhPPZlroDMSiLtRZPm98ub+lG1iREGibtqP67EyNvGWRjuZU262UkT295mUZYzsUmwH9jIcwfsz3AFOqfw==
+"@fluentui/react-popover@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-popover/-/react-popover-0.0.0-nightly-20261221-0408.1.tgz#a2c2681e3079c9b86fc376fa38a1d91dfd0001c8"
+  integrity sha512-Nawi3Ga4KLAZrJu/j4T/a80suXRVj3thVC+UXJaU8M2+/5JorgN+YYiGhoV301rHC6NFHtJRE4Fv8k2yfZQ8pw==
   dependencies:
-    "@fluentui/keyboard-keys" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-aria" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-context-selector" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-jsx-runtime" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-motion" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-motion-components-preview" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-portal" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-positioning" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-tabster" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-theme" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/keyboard-keys" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-aria" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-context-selector" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-jsx-runtime" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-motion" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-motion-components-preview" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-portal" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-positioning" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-tabster" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-theme" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
@@ -2151,14 +2149,14 @@
     "@fluentui/react-tabster" "^9.23.2"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-portal@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-portal/-/react-portal-0.0.0-nightly-20261116-0408.1.tgz#d533c390192cd1c3cfa4f0c2c07116cac15679cb"
-  integrity sha512-YRRlBH4lgxcy8pqKGFvzW3MV1tCFTzus+R9Uigq8bamFb6ZL2D7s1inu2yiPeUdFxfb9dnL7+8Z1mbCLgNYasQ==
+"@fluentui/react-portal@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-portal/-/react-portal-0.0.0-nightly-20261221-0408.1.tgz#c09a58af17d65dc2d24d8118364362ae3312b43e"
+  integrity sha512-t4IkWd6qKFytxxH/DUjf451fkhxz/omZTrU5tylf8zCboL3vBPTVDG7YMe4uBHHlUMOgLnNNZFJzCdEzNUkJ6g==
   dependencies:
-    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-tabster" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-tabster" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
@@ -2173,16 +2171,14 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-positioning@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-positioning/-/react-positioning-0.0.0-nightly-20261116-0408.1.tgz#2e8b760ba981b671579924496f0d98028a3138aa"
-  integrity sha512-mvFkUS312KqKOzt7Fpt06siKdHfZeSXC0QHFt0EjTnO4dmKt1K+LMtZaO7hx9qT0NGRtRGOg2GFB6lqPLOBDpQ==
+"@fluentui/react-positioning@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-positioning/-/react-positioning-0.0.0-nightly-20261221-0408.1.tgz#76813fc5812cf358f3af7a0c83f9f491b642fe55"
+  integrity sha512-BxNC9rJrbs2xlzQwyKeN7B6yCf7v3ZdWLSw0oHncbm7cAh1IXsFPKKHfWfVuTAKYY+MP8BgdkiBMEAiZQkZvRA==
   dependencies:
-    "@floating-ui/devtools" "^0.2.3"
-    "@floating-ui/dom" "^1.6.12"
-    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-theme" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-theme" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
     use-sync-external-store "^1.4.0"
@@ -2286,12 +2282,12 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-shared-contexts@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-shared-contexts/-/react-shared-contexts-0.0.0-nightly-20261116-0408.1.tgz#bb6547e8cb40811b4da40375239d4f0e7f02e060"
-  integrity sha512-U95niJyEYwiZvSRgdNzcdqhZXMU1Tjdb5P+C0RLaag6LmzUKnbfYlAdzRQvpQTay+0QS6nUnOGRGh/OWp10KWw==
+"@fluentui/react-shared-contexts@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-shared-contexts/-/react-shared-contexts-0.0.0-nightly-20261221-0408.1.tgz#1535393f5a292ccb22992da08b6552e5302c002c"
+  integrity sha512-HjTHLbFyfi5xnCF4cwe+v03FbugqoV2JGDe6UElsucgFlIT5u+k2v+7rMLfN4o9V/0esOOh1IuqTZK9hThRenw==
   dependencies:
-    "@fluentui/react-theme" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/react-theme" "0.0.0-nightly-20261221-0408.1"
     "@swc/helpers" "^0.5.1"
 
 "@fluentui/react-shared-contexts@^9.25.2":
@@ -2423,14 +2419,14 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-tabster@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-tabster/-/react-tabster-0.0.0-nightly-20261116-0408.1.tgz#c0448ec08c4df11f2dfa2e77724e6836be81ac46"
-  integrity sha512-V2RRrIEMwE75dCX09myffivCvphTQSw3AzH0l9hK9xf7EfMN4E4jz/akSN5oTIefc2Xcs/sPYJglcZFSgH6rKQ==
+"@fluentui/react-tabster@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-tabster/-/react-tabster-0.0.0-nightly-20261221-0408.1.tgz#5dba01a455b9cc4d57fc13fe5eaa26e557c4f9bb"
+  integrity sha512-ZxIy15gL0ESKQ5r0y0/RJP16MdHra+pSCk3EN79nkBoFJZ6TPGHHNvup1hEZRBwqms3B/dzHKsnHYM/F0ybbUw==
   dependencies:
-    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-theme" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-theme" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
     keyborg "^3.498.0"
@@ -2532,12 +2528,12 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-theme@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-theme/-/react-theme-0.0.0-nightly-20261116-0408.1.tgz#e6b54209646f0c210526485d0de89c6999938a09"
-  integrity sha512-Cne8rNH5SXhC+DBOCx6Xez6cjxoQeKWr6TI/rVgrB9VMTIt93uYc6ebL/Hgff1ixbjiyMLEorKkNaMPIL4bDcQ==
+"@fluentui/react-theme@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-theme/-/react-theme-0.0.0-nightly-20261221-0408.1.tgz#57e393c8b5329d85925715ff1bb132eff4e26aad"
+  integrity sha512-eB7R6auwM9ryluWD7imNqhf+IQCkIKZgch/4Td+rpawi1zYYC0NM2vPfOy5CcuijQ0UO73xur9YkVQO2zfySlA==
   dependencies:
-    "@fluentui/tokens" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/tokens" "0.0.0-nightly-20261221-0408.1"
     "@swc/helpers" "^0.5.1"
 
 "@fluentui/react-theme@^9.2.0":
@@ -2584,19 +2580,19 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-tooltip@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-tooltip/-/react-tooltip-0.0.0-nightly-20261116-0408.1.tgz#29e4b70c7116ca8dec999a1885b9f8fea47a6f6a"
-  integrity sha512-yZu/yLz1vmAxrg8emdM2y/fLuK+mIQkI7EjjCRgyHgHZ0uj0LSrTJtA4Axqz+9YyLwb3+CgqzK4tBHm0vHGUzQ==
+"@fluentui/react-tooltip@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-tooltip/-/react-tooltip-0.0.0-nightly-20261221-0408.1.tgz#15d158e83e08f8515b20c52452d39c417233f58b"
+  integrity sha512-wpnetcIkrsiN/eQsnC5rwVHk/KnJhjZxRZI22/pyiwODacISBLk27TW9URdJFeuZ/2RDFC2OgzygThsfZl2KYA==
   dependencies:
-    "@fluentui/keyboard-keys" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-jsx-runtime" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-portal" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-positioning" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-tabster" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-theme" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-utilities" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/keyboard-keys" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-jsx-runtime" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-portal" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-positioning" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-tabster" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-theme" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-utilities" "0.0.0-nightly-20261221-0408.1"
     "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
@@ -2639,13 +2635,13 @@
     "@griffel/react" "^1.5.22"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-utilities@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-utilities/-/react-utilities-0.0.0-nightly-20261116-0408.1.tgz#b4323f1e865a408d9f20076444e8ced8977dc90b"
-  integrity sha512-pcZIrDvLnp3ohGh4pYe28xndgeY6R02iKi5TCzsJbEbWs2a2PHUXbpnKs/kAAO1NNjR9kj3IvF0HC1x8yheTVg==
+"@fluentui/react-utilities@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-utilities/-/react-utilities-0.0.0-nightly-20261221-0408.1.tgz#1ebeceb417df61ecf04c4d708cad70f319974dbe"
+  integrity sha512-ochNc1qc1Tk5I3fqj+Jwlsm8+9sD4B/+05gvCJXYV96fZ4LBKoUSwhmo9XTOsMVCfuXHORzWhnyK5ozW7tslYw==
   dependencies:
-    "@fluentui/keyboard-keys" "0.0.0-nightly-20261116-0408.1"
-    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261116-0408.1"
+    "@fluentui/keyboard-keys" "0.0.0-nightly-20261221-0408.1"
+    "@fluentui/react-shared-contexts" "0.0.0-nightly-20261221-0408.1"
     "@swc/helpers" "^0.5.1"
 
 "@fluentui/react-utilities@^9.25.1":
@@ -2744,10 +2740,10 @@
     "@fluentui/utilities" "^8.17.4"
     tslib "^2.1.0"
 
-"@fluentui/tokens@0.0.0-nightly-20261116-0408.1":
-  version "0.0.0-nightly-20261116-0408.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/tokens/-/tokens-0.0.0-nightly-20261116-0408.1.tgz#46efab3fc371b7393447be041db19b99e40106ca"
-  integrity sha512-XtFn8+POG0ZBWbMXjGp0pl+s5slQg+vsafaUVDfRP7bUI+cSwtU824SpSokOhPpWMajkDi46kfvIR8uB/hG9GQ==
+"@fluentui/tokens@0.0.0-nightly-20261221-0408.1":
+  version "0.0.0-nightly-20261221-0408.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/tokens/-/tokens-0.0.0-nightly-20261221-0408.1.tgz#542091b9b9f443258f6d8bf4aca935cac09c37eb"
+  integrity sha512-vPDDYXQCOi+2NQCm3cz3TmKFm0pJt8AiA2mgpUR0mUxTk2fhBILBJdqmxexu1llk2CIAlco+flgdvd03qL0rSQ==
   dependencies:
     "@swc/helpers" "^0.5.1"
 
